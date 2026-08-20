@@ -1,6 +1,14 @@
 <h1 align="center">Jellyfin IMVDb Plugin</h1>
 <h3 align="center">Part of the <a href="https://jellyfin.org">Jellyfin Project</a></h3>
 
+## Bananz0 Jellyfin 12 build
+
+This fork accepts nullable Discogs identifiers returned by IMVDb and uses a distinct plugin ID so an official-catalog package cannot replace it.
+
+Add this repository URL to Jellyfin's plugin catalogs:
+
+`https://raw.githubusercontent.com/Bananz0/jellyfin-plugin-imvdb/refs/heads/fix/jellyfin-12-null-discogs/manifest.json`
+
 <p align="center">
 <img alt="Plugin Banner" src="https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/plugins/SVG/jellyfin-plugin-imvdb.svg?sanitize=true"/>
 <br/>

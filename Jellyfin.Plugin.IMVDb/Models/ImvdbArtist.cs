@@ -29,5 +29,5 @@ public class ImvdbArtist
     /// Gets or sets the discogs id.
     /// </summary>
     [JsonPropertyName("discogs_id")]
-    public int DiscogsId { get; set; }
+    public int? DiscogsId { get; set; }
 }

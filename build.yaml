@@ -1,10 +1,10 @@
 ---
-name: "IMVDb"
-guid: "e29621a5-fa9e-4330-982e-ef6e54c0cad2"
-version: 5
+name: "IMVDb (Bananz0)"
+guid: "a3d9e80a-ee2d-4a64-af21-c3aeb224cfaa"
+version: 12.0.0.1
 targetAbi: "12.0.0.0"
 framework: "net9.0"
-owner: "jellyfin"
+owner: "Bananz0"
 overview: "Get Music Video metadata from IMVDb"
 description: >
   Get Music Video metadata from IMVDb
@@ -13,8 +13,5 @@ category: "Music"
 artifacts:
   - "Jellyfin.Plugin.IMVDb.dll"
 changelog: |-
-  - Jellyfin 10.11 support (#29) @crobibero
-  - Update settings page (#30) @thornbill
-
-  ### Bug Fixes ###
-  - Restore manual search for new items (#27) @abrain
+  - Accept null discogs_id values returned by IMVDb
+  - Pin Jellyfin packages to 12.0 RC4
