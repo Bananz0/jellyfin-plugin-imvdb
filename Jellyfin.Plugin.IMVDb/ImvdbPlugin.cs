@@ -35,10 +35,13 @@ public class ImvdbPlugin : BasePlugin<PluginConfiguration>, IHasWebPages
     public static ImvdbPlugin? Instance { get; private set; }
 
     /// <inheritdoc />
-    public override string Name => "IMVDb";
+    public override string Name => "IMVDb (Bananz0)";
 
     /// <inheritdoc />
-    public override Guid Id => new Guid("A4967B35-15B3-46F0-BC7E-0B7D90623A85");
+    public override Guid Id => new Guid("A3D9E80A-EE2D-4A64-AF21-C3AEB224CFAA");
+
+    /// <inheritdoc />
+    public override string ConfigurationFileName => "Jellyfin.Plugin.IMVDb.xml";
 
     /// <inheritdoc />
     public IEnumerable<PluginPageInfo> GetPages()
